@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery - Responsive Fotoğraf Galerisi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <i class="fas fa-camera"></i>
+                Photo Gallery
+            </h1>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active" data-filter="all">Tümü</a></li>
+                    <li><a href="#" class="nav-link" data-filter="nature">Doğa</a></li>
+                    <li><a href="#" class="nav-link" data-filter="architecture">Mimari</a></li>
+                    <li><a href="#" class="nav-link" data-filter="people">İnsanlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Fotoğraflarda ara...">
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Nature Images -->
+                <div class="gallery-item" data-category="nature" data-title="Gün Batımı Dağları" data-description="Muhteşem gün batımı manzarası">
+                    <img src="images/nature/sunset-mountains.jpg" alt="Gün Batımı Dağları" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Gün Batımı Dağları</h3>
+                            <p>Muhteşem gün batımı manzarası</p>
+                            <button class="view-btn" data-image="images/nature/sunset-mountains.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature" data-title="Sonbahar Şelalesi" data-description="Sonbahar renklerinde şelale">
+                    <img src="images/nature/waterfall-autumn.jpg" alt="Sonbahar Şelalesi" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Sonbahar Şelalesi</h3>
+                            <p>Sonbahar renklerinde şelale</p>
+                            <button class="view-btn" data-image="images/nature/waterfall-autumn.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature" data-title="Dağ Vadisi" data-description="Yeşil vadiler ve dağlar">
+                    <img src="images/nature/mountain-valley.jpg" alt="Dağ Vadisi" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Dağ Vadisi</h3>
+                            <p>Yeşil vadiler ve dağlar</p>
+                            <button class="view-btn" data-image="images/nature/mountain-valley.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architecture Images -->
+                <div class="gallery-item" data-category="architecture" data-title="Modern Bina" data-description="Çağdaş mimari tasarım">
+                    <img src="images/architecture/modern-building.jpg" alt="Modern Bina" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Modern Bina</h3>
+                            <p>Çağdaş mimari tasarım</p>
+                            <button class="view-btn" data-image="images/architecture/modern-building.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture" data-title="Müze Mimarisi" data-description="Tarihi ve modern karışımı">
+                    <img src="images/architecture/museum-architecture.jpg" alt="Müze Mimarisi" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Müze Mimarisi</h3>
+                            <p>Tarihi ve modern karışımı</p>
+                            <button class="view-btn" data-image="images/architecture/museum-architecture.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture" data-title="Opera Binası" data-description="İkonik opera binası">
+                    <img src="images/architecture/opera-house.jpg" alt="Opera Binası" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Opera Binası</h3>
+                            <p>İkonik opera binası</p>
+                            <button class="view-btn" data-image="images/architecture/opera-house.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- People Images -->
+                <div class="gallery-item" data-category="people" data-title="Kadın Portresi" data-description="Şehir ışıklarında portre">
+                    <img src="images/people/portrait-woman.jpg" alt="Kadın Portresi" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Kadın Portresi</h3>
+                            <p>Şehir ışıklarında portre</p>
+                            <button class="view-btn" data-image="images/people/portrait-woman.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="people" data-title="Çocuk Portresi" data-description="Doğal gülümseme">
+                    <img src="images/people/portrait-boy.jpg" alt="Çocuk Portresi" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Çocuk Portresi</h3>
+                            <p>Doğal gülümseme</p>
+                            <button class="view-btn" data-image="images/people/portrait-boy.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    Daha Fazla Yükle
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="lightbox-image-container">
+                <img src="" alt="" id="lightboxImage">
+                <div class="lightbox-info">
+                    <h3 id="lightboxTitle"></h3>
+                    <p id="lightboxDescription"></p>
+                </div>
+            </div>
+            <div class="lightbox-counter">
+                <span id="lightboxCounter"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Photo Gallery. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
